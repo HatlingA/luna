@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>My cycle</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -84,7 +84,11 @@ nav a[aria-current],.chip[aria-pressed=true]{color:var(--rose-o)}
 main,.top,#banner>div{max-width:560px}.cols{display:block}.cols>div+div>section:first-child{border-top:1px solid var(--line)}
 .top{position:relative;padding-bottom:0}.art{display:block;width:100%;margin-top:26px}main section:has(>.pick){padding:34px 0 32px}main section:has(>.pick)+section{padding-top:32px}
 .top h1{padding-bottom:0;min-height:44px}
-nav a[aria-current]{background:var(--mist);color:var(--moss)}nav a{max-width:140px}
+nav a[aria-current]{background:var(--mist);color:var(--moss)}nav a{max-width:none}
+/* Buttons sized to their words, so the space between words is even; room for the iPhone home bar */
+nav{gap:6px;padding:10px 14px max(12px,env(safe-area-inset-bottom))}#toast{bottom:calc(84px + env(safe-area-inset-bottom))}nav a{flex:1 1 auto;padding:11px 6px}
+body{padding-top:env(safe-area-inset-top);padding-bottom:calc(112px + env(safe-area-inset-bottom))}
+body[data-v=insights] main section:first-child{padding-top:36px}
 .pick{gap:8px}.pick button{padding:13px 2px;background:var(--mist);color:var(--ink)}.pick button[aria-pressed=true]{background:var(--moss);color:var(--bg);border-color:transparent}
 .eats svg,.plate{background:var(--mist)!important;color:inherit}.iron{border:0;background:var(--mist)}
 .grid{gap:6px 0}.wd{gap:0}
@@ -354,7 +358,7 @@ function draw(){calc();mon||=iso(sel);$('banner').hidden=!st.sample;
  $('bt').textContent=t('This is made-up sample data. Add your Clue file under');$('bm').textContent=t('Settings');$('nav').ariaLabel=t('Main');$('dlg').ariaLabel=t('Log a day');$('lang').ariaLabel=t('Language');
  ['Today','Phases','Nutrition','Insights'].forEach((w,k)=>$('nav').children[k].textContent=t(w));document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
  $('app').innerHTML=V[view]();$('art').innerHTML=scene(view);
- document.querySelectorAll('#nav a').forEach(a=>a.hash==='#'+view?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
+ document.body.dataset.v=view;document.querySelectorAll('#nav a').forEach(a=>a.hash==='#'+view?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
 function route(){const h=location.hash.slice(1),g=h==='settings';if(g)setOpen=true;view=g?'insights':V[h]?h:'today';draw();scrollTo(0,0);if(g)$('settings').scrollIntoView()}
 
 // ---- changes ----
