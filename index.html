@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Marcellus&display=swap">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#fff,#1c1715);--ink:light-dark(#33272a,#f3ebe5);--mut:light-dark(#6f6260,#b9aaa3);--line:light-dark(#e6dedb,#3d3430);--soft:light-dark(#f6f2f0,#282120);--rose:light-dark(#985a5b,#b8747a);--butter:light-dark(#ebe5df,#37302c);--sage:light-dark(#dea36c,#d3a06f);--green:light-dark(#dea36c,#d3a06f);--ongreen:light-dark(#fff,#2b1c16);--lilac:light-dark(#ebe5df,#37302c);--deep:light-dark(#7f4248,#dba0a3);--ondeep:light-dark(#fff,#2b1416);--pro:light-dark(#5a4055,#c7a9c0);--lh:light-dark(#96611f,#dba868);--fsh:light-dark(#5c6b78,#a3b4c2);--rose-o:light-dark(#fff,#1f0f10);--butter-o:light-dark(#33272a,#f3ebe5);--sage-o:light-dark(#2b1c12,#2a1a0c);--lilac-o:light-dark(#33272a,#f3ebe5);--pred:light-dark(#f3e4e3,#3c2a2b);--crater:light-dark(#dfcba2,#d3c19a);--sun:light-dark(#dea36c,#d3a06f);--moon:light-dark(#f1e3c4,#efe3c8);--shade:light-dark(#6f6662,#40393a);--mist:light-dark(#f0f3ea,#262b22);--moss:light-dark(#4d5d42,#b9c9a9)}
+--bg:light-dark(#fff,#1c1715);--ink:light-dark(#33272a,#f3ebe5);--mut:light-dark(#6f6260,#b9aaa3);--line:light-dark(#e6dedb,#3d3430);--soft:light-dark(#f6f2f0,#282120);--rose:light-dark(#985a5b,#b8747a);--butter:light-dark(#ebe5df,#37302c);--sage:light-dark(#dea36c,#d3a06f);--green:light-dark(#dea36c,#d3a06f);--ongreen:light-dark(#fff,#2b1c16);--lilac:light-dark(#ebe5df,#37302c);--deep:light-dark(#7f4248,#dba0a3);--ondeep:light-dark(#fff,#2b1416);--pro:light-dark(#5a4055,#c7a9c0);--lh:light-dark(#96611f,#dba868);--fsh:light-dark(#5c6b78,#a3b4c2);--rose-o:light-dark(#fff,#1f0f10);--butter-o:light-dark(#33272a,#f3ebe5);--sage-o:light-dark(#2b1c12,#2a1a0c);--lilac-o:light-dark(#33272a,#f3ebe5);--pred:light-dark(#f3e4e3,#3c2a2b);--crater:light-dark(#b5aa98,#8d8474);--sun:light-dark(#dea36c,#d3a06f);--moon:light-dark(#e2d6bd,#ece4d3);--limb:light-dark(#bfae8f,#c4b9a3);--mare:light-dark(#aa9d87,#aea28d);--ray:light-dark(#faf5ea,#fffaf0);--mist:light-dark(#f0f3ea,#262b22);--moss:light-dark(#4d5d42,#b9c9a9)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
@@ -67,8 +67,8 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
 .sym{display:grid;grid-template-columns:110px repeat(4,minmax(0,1fr));align-items:center;min-height:42px;text-align:center;font-size:14px}.sym>:first-child{text-align:left}.sym i{display:block;margin:auto;border-radius:50%;background:var(--c)}
 .bar u{display:flex}.bar u s{flex:none}
 #wave{display:block;width:100%}nav a{padding-inline:2px;font-size:14px}
-.eats{list-style:none;margin:0;padding:0;display:grid;gap:16px}.eats li{display:grid;grid-template-columns:60px 1fr;gap:14px;align-items:center}.eats svg{width:60px;height:60px;padding:7px;border-radius:18px;background:color-mix(in srgb,var(--c) 45%,var(--bg))}
-.focus{font-size:17px;margin-bottom:18px}.meals{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:0}.meals dt{font-size:14px;padding-top:2px}.meals dd{margin:0;font-weight:500}
+.eats{list-style:none;margin:0;padding:0;display:grid;gap:22px}.eats li{display:grid;grid-template-columns:60px 1fr;gap:14px;align-items:center}.eats svg{width:60px;height:60px;padding:7px;border-radius:18px;background:color-mix(in srgb,var(--c) 45%,var(--bg))}
+.focus{font-size:17px;margin-bottom:26px}.meals{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:0}.meals dt{font-size:14px;padding-top:2px}.meals dd{margin:0;font-weight:500}
 .lv{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.lv div{display:grid;grid-template-columns:26px 1fr;column-gap:10px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:10px 12px;line-height:1.3}.lv svg{grid-row:1/3;width:26px}.lv dd{margin:0;font-weight:600;font-size:15px}
 .hk{display:grid;grid-template-columns:auto auto auto auto;gap:6px;margin-bottom:10px}.hk button{padding:6px 4px;font-size:14px;font-weight:600;color:var(--c);border:1px solid var(--line);white-space:nowrap}.hk button[aria-pressed=true]{background:var(--c);color:var(--bg);border-color:var(--c)}
 .fe{display:inline-block;background:var(--deep);color:var(--ondeep);border-radius:10px;padding:1px 9px;font-size:13px;font-weight:600;margin-left:4px;vertical-align:1px}
@@ -82,10 +82,10 @@ nav a[aria-current],.chip[aria-pressed=true]{color:var(--rose-o)}
 .eats svg{background:color-mix(in srgb,var(--c) 20%,var(--bg))}
 /* one column everywhere */
 main,.top,#banner>div{max-width:560px}.cols{display:block}.cols>div+div>section:first-child{border-top:1px solid var(--line)}
-.top{position:relative;padding-bottom:0}.art{display:block;width:100%;margin-top:4px}
+.top{position:relative;padding-bottom:0}.art{display:block;width:100%;margin-top:26px}main section:has(>.pick){padding:34px 0 32px}main section:has(>.pick)+section{padding-top:32px}
 .top h1{padding-bottom:0;min-height:44px}
 nav a[aria-current]{background:var(--mist);color:var(--moss)}nav a{max-width:140px}
-.pick button{background:var(--mist);color:var(--ink)}.pick button[aria-pressed=true]{background:var(--moss);color:var(--bg);border-color:transparent}
+.pick{gap:8px}.pick button{padding:13px 2px;background:var(--mist);color:var(--ink)}.pick button[aria-pressed=true]{background:var(--moss);color:var(--bg);border-color:transparent}
 .eats svg,.plate{background:var(--mist)!important;color:inherit}.iron{border:0;background:var(--mist)}
 .grid{gap:6px 0}.wd{gap:0}
 .day{aspect-ratio:auto;height:44px;border:0;border-radius:0;background:none;color:var(--ink)}
@@ -218,12 +218,14 @@ const moonAngle=(ms=Date.now())=>{const d=ms/DAY-10957.5,R=Math.PI/180,g=(357.52
 const MOONS=['New moon','Waxing crescent','First quarter','Waxing gibbous','Full moon','Waning gibbous','Last quarter','Waning crescent'];
 // New, quarter and full cover about a day either side of the exact moment
 const moonIx=a=>{const q=Math.round(a/90);return Math.abs(a-q*90)<12?q%4*2:Math.floor(a/90)*2+1};
-const moon=(x,y,q,a,on)=>{const f=(1-Math.cos(a*Math.PI/180))/2,w=a<180,e=q*Math.abs(1-2*f),lit=`M0 ${-q}A${q} ${q} 0 0 ${w?1:0} 0 ${q}A${e} ${q} 0 0 ${(f>.5)===w?1:0} 0 ${-q}Z`,id='m'+Math.round(a)+(on?'n':'');
- return `<g transform="translate(${x} ${y})"><circle r="${q}" fill="var(--shade)"/>${f>.01?`<clipPath id="${id}"><path d="${lit}"/></clipPath><path d="${lit}" fill="var(--moon)"/><g clip-path="url(#${id})" fill="var(--crater)">${[[-.3,-.35,.26],[.28,-.18,.17],[-.12,.3,.2],[.4,.38,.13],[-.58,.12,.12]].map(c=>`<circle cx="${c[0]*q}" cy="${c[1]*q}" r="${c[2]*q}"/>`).join('')}</g>`:''}<circle r="${q}" fill="none" stroke="var(--crater)" stroke-width=".8"/>${on?`<circle r="${q+5}" fill="none" stroke="var(--moss)" stroke-width="2.200"/>`:''}</g>`};
+// Only the lit part is drawn. A new moon is just a faint outline, since nothing is lit.
+const moon=(x,y,q,a,on)=>{const f=(1-Math.cos(a*Math.PI/180))/2,w=a<180,e=q*Math.abs(1-2*f),lit=`M0 ${-q}A${q} ${q} 0 0 ${w?1:0} 0 ${q}A${e} ${q} 0 0 ${(f>.5)===w?1:0} 0 ${-q}Z`,id='m'+Math.round(a)+(on?'n':''),z=q/50;
+ return `<g transform="translate(${x} ${y})">${f<.012?`<circle r="${q-.5}" fill="none" stroke="var(--crater)" stroke-width="1" stroke-dasharray="2 2.500"/>`:`<clipPath id="${id}"><path d="${lit}"/></clipPath><g clip-path="url(#${id})"><circle r="${q}" fill="url(#mg)"/><g transform="scale(${z}) rotate(-12)"><g fill="var(--mare)" filter="url(#mb)"><path d="M-34-20C-30-36-12-38-6-30C0-22-8-12-16-12C-20-4-36-6-34-20Z"/><path d="M4-26C10-32 20-28 20-20C20-13 8-12 4-18Z"/><path d="M16-12C24-18 34-10 32-2C28 6 14 4 13-4Z"/><path d="M34-22a6 5 0 1 0 .1 0Z"/><path d="M-42-4C-36-10-24-4-20 4C-14 10-22 22-30 18C-40 14-46 4-42-4Z"/><path d="M-16 14C-8 8 2 14 0 20C-4 28-16 26-18 20Z"/><path d="M30 6C36 4 40 12 36 18C30 20 26 12 30 6Z"/></g><g fill="var(--ray)"><circle cx="-6" cy="38" r="3.600"/><circle cx="-18" cy="-1" r="3"/><circle cx="-34" cy="-6" r="2"/><circle cx="14" cy="24" r="2.400"/><circle cx="24" cy="33" r="1.800"/></g><path d="M-6 38L-14 20M-6 38L6 18M-6 38L-26 32M-6 38L14 40" stroke="var(--ray)" stroke-width="1" opacity=".6"/></g></g>`}${on?`<circle r="${q+6}" fill="none" stroke="var(--moss)" stroke-width="2"/>`:''}</g>`};
+const MDEF='<defs><radialGradient id="mg"><stop offset="0" stop-color="var(--moon)"/><stop offset=".7" stop-color="var(--moon)"/><stop offset="1" stop-color="var(--limb)"/></radialGradient><filter id="mb" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3.400"/></filter></defs>';
 // Eight phases in order, with the current one circled and drawn as it looks now
-const moons=at=>{const a=moonAngle(),n=moonIx(a);return MOONS.map((_,k)=>{const[x,y]=at(k);return moon(x,y,12.5,k===n?a:k*45,k===n)}).join('')};
+const moons=at=>{const a=moonAngle(),n=moonIx(a);return MDEF+MOONS.map((_,k)=>{const[x,y]=at(k);return moon(x,y,15,k===n?a:[0,54,90,130,180,230,270,306][k],k===n)}).join('')};
 const moonText=()=>{const a=moonAngle();return t('Moon now: {0}, {1}% lit',t(MOONS[moonIx(a)]).toLowerCase(),Math.round((1-Math.cos(a*Math.PI/180))*50))};
-const scene=v=>v==='today'?`<p class="sm mut">${moonText()}</p>`:`<svg class="art" viewBox="0 0 400 62">${moons(k=>[46+k*44,24+(k-3.5)**2*1.1])}</svg><p class="sm mut" style="text-align:center">${moonText()}</p>`;
+const scene=v=>v==='today'?`<p class="sm mut">${moonText()}</p>`:`<svg class="art" viewBox="0 0 400 64">${moons(k=>[39+k*46,24+(k-3.5)**2*1.1])}</svg><p class="sm mut" style="text-align:center;margin-top:12px">${moonText()}</p>`;
 let solo=null;
 function wave(i,sel){const W=360,T=58,B=226,H=276,x=d=>(d-1)/i.len*W,ov=i.ov,L=i.len+1,Y=v=>B-v*1.55,pe=i.b.menstrual[1]+1;
  const pts={est:[[1,12],[pe,20],[ov-1.5,98],[ov+2,40],[ov+7,62],[L,12]],pro:[[1,8],[ov-1,8],[ov+7,92],[L,9]],lh:[[1,12],[ov-3,16],[ov-1,104],[ov+1,16],[L,10]],fsh:[[1,24],[Math.min(4,pe),34],[ov-4,16],[ov-1,50],[ov+1.5,14],[ov+8,8],[L,22]]};
@@ -284,7 +286,7 @@ const phase=p=>t({menstrual:'Your period',follicular:'Follicular phase',ovulatio
 function ring(){const u=until(),i=info(M.T),N=i.len,Q=172,A=d=>(d-1)/N*2*Math.PI,P=(d,q)=>[220+q*Math.sin(A(d)),220-q*Math.cos(A(d))],
   arc=(b,e,c)=>e<b?'':`<path d="M${P(b,Q)}A${Q} ${Q} 0 0 1 ${P(e+.001,Q)}" stroke="var(--${c})" stroke-width="32" stroke-linecap="round" fill="none"/>`,
   per=i.b.menstrual[1],real=Math.min(per,M.last.end-i.s+1),[x,y]=P(i.day,Q);
- return `<svg id="ring" viewBox="0 -28 440 446" role="img" aria-label="${phase(i.ph)}, ${u.join(' ')}"><circle cx="220" cy="220" r="${Q}" fill="none" stroke="var(--lilac)" stroke-width="32"/>${moons(k=>{const a=(k-3.5)*.225;return[220+226*Math.sin(a),220-226*Math.cos(a)]})}
+ return `<svg id="ring" viewBox="0 -34 440 452" role="img" aria-label="${phase(i.ph)}, ${u.join(' ')}"><circle cx="220" cy="220" r="${Q}" fill="none" stroke="var(--lilac)" stroke-width="32"/>${moons(k=>{const a=(k-3.5)*.225;return[220+226*Math.sin(a),220-226*Math.cos(a)]})}
 ${arc(1,per,'pred')}${arc(1,real,'rose')}${arc(i.ov-1,i.ov+1,'sage')}
 ${Array.from({length:N},(_,k)=>{const d=k+1,[a,b]=P(d,140),[f,g]=P(d,Q);return `<circle cx="${a}" cy="${b}" r="2.4" fill="var(--${d<=per?'rose':Math.abs(d-i.ov)<2?'sage':'mut'})" opacity="${d<=per||Math.abs(d-i.ov)<2?1:.35}"/><circle data-n="${i.s+k}" cx="${f}" cy="${g}" r="18" fill="transparent" style="cursor:pointer"/>`}).join('')}
 <g style="pointer-events:none" text-anchor="middle"><circle cx="${x}" cy="${y}" r="29" fill="var(--bg)" stroke="var(--moss)" stroke-width="2.500"/><text x="${x}" y="${y-6}" font-size="12.500" fill="var(--mut)">${t('Day')}</text><text x="${x}" y="${y+15}" font-size="21" font-weight="700" fill="var(--ink)">${i.day}</text>
